@@ -1,0 +1,25 @@
+{
+  "name": "comosny-landing",
+  "version": "1.0.0",
+  "description": "High Availability Architecture for Compounding Operational Assets",
+  "type": "module",
+  "license": "MIT",
+  "author": "COMOSNY",
+  "keywords": [
+    "operational-architecture",
+    "systems",
+    "landing-page",
+    "cloea"
+  ],
+  "scripts": {
+    "serve": "python -m http.server 8000 --directory .",
+    "serve-node": "npx http-server",
+    "build": "echo \"No build step required for static site\"",
+    "test": "echo \"No tests configured\""
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "github.com/comosny/landing"
+  }
+}
